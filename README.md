@@ -1,5 +1,7 @@
 # ux-workflow-check
 
+![ux-workflow-check](social-preview.png)
+
 **An agent skill that finds what users need but nobody wrote down — by forcing the agent to live through the product as the user, not review it as the builder.**
 
 Works as a portable skill for Claude Code, Codex, Gemini CLI, Grok, and any agent you can hand a prompt to.
